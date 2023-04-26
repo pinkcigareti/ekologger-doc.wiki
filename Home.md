@@ -1,1 +1,1 @@
-Welcome to the ekologger-doc wiki!
+For type defenitions please see rpcdef.h file
