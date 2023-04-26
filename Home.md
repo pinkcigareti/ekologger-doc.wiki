@@ -1,1 +1,1 @@
-For type defenitions please see rpcdef.h file
+For type definitions please see rpcdef.h file
