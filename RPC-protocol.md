@@ -1,0 +1,39 @@
+# **Supported IDs**
+## Standart IDs
+| Name | ID | Signature (Slave / Master) | Expected type (Slave/ Master) | Description |
+|---|---|---|---|---|
+| RPC_GET_DEVICE_IDS | 0 | BYTEARRAY_void | | Returns Supported Device Ids |
+| RPC_GET_DEVICE_ID  | 1 | BYTEARRAY_void | OldDeviceId_t / null | |Returns Old Device Id struct |
+| RPC_SET_DEVICE_DATE_TIME  | 6 | BOOL_DATETIME | bool / int64_t |Sets Device Date Time  |
+| RPC_GET_DEVICE_DATE_TIME | 7  | DATETIME_void | int64_t / null | Returns Device Current Date Time (ms passed since 01.01.2000) |
+| RPC_FACTORY_RESET        | 8  | void_void     | null / null | Resets Device Settings to default state |
+| RPC_POWER_OFF            | 9  | void_void     | null/ null  | Powers off Device |
+| RPC_GET_POWER_STATUS     | 11 | BYTEARRAY_void | PowerStatus_t / null| Returns Device Power Status struct |
+| RPC_DIR_LIST_START       | 12 |                | Start directory listing |
+| RPC_DIR_LIST_NEXT_GET    | 13 | BYTEARRAY_BYTEARRAY| Returns Next Directory Item |
+| RPC_DIR_DELETE           | 14 |                     | Deletes selected directory, returns fs result code |
+| RPC_FILE_DELETE          | 15 | UINT16_BYTEARRAY | Deletes selected file, returns fs result code |
+| RPC_FS_FREE_SPACE_GET    | 16 | void_BYTEARRAY | Returns FsInfo struct
+| RPC_FILE_READ_START      | 17 | BYTEARRAY_BYTEARRAY | Start file read sequence, if file exists return first chunk of data, else returns fs result code |
+| RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null |Returns Next Chunk of file, if no chunks left returns empty BYTEARRAY |
+| RPC_FIND_ME        | 20 | void_void | |
+| RPC_GET_SOFTWARE_INFO | 21 | BYTEARRAY_void | Returns Software Info struct |
+| RPC_GET_MODERN_DEVICE_ID | 22 | BYTEARRAY_void | ModernDeviceId_t / null |Returns Modern Device Id struct |
+
+
+## Custom IDs
+
+| Name | ID | Signature | Expected type (Slave/ Master)| Description | 
+| ---- | ---- | ---- | ---- | ---- |
+| RPC_SET_OPERATION_MODE | 2056 | void_UINT8 | null / uint8_t | Sets Meteo Mode on selected probe |
+| RPC_GET_OPERATION_MODE | 2057 | UINT8_void | uint8_t / null | Returns Meteo Mode from selected probe |
+| RPC_GET_LIVE_DATA | 2058 | BYTEARRAY_void | MeteoLiveData_t / null | Returns Live Data struct from selected probe |
+| RPC_GET_BIG_LIVE_DATA  | 2059 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Live Data struct from both probes |
+| RPC_GET_SENSOR_PRESENCE | 2060 | UINT8_void | SensorPresence_t / null | Returns Sensor presence struct for selected probe |
+| RPC_SET_ACTIVE_PROBE | 2068 | void_UINT8 |  null / uint8_t | Sets device active probe. 0 - first probe, 1 - second. Other values will return RPC_PARAM0_ERROR |
+| RPC_GET_ACTIVE_PROBE | 2069  | UINT8_void | uint8_t / null | Returns selected probe index |
+| RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings |
+| RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct
+| RPC_SAVE_LIVE_DATA | 2092  | UINT16_void | uint16_t / null | Saves Current Live Data struct to internal storage, returns f_result code |
+
+
