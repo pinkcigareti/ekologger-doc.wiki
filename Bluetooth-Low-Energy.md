@@ -39,7 +39,7 @@ Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where x
 | Characteristic name | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
 | ----| ----| ---| ----| ---- | ---- |----|
 | Temperature C, probe 1 | 0504 | float32 | 4  | Read/Notify | No | Read measured temperature from probe 1 |
-| Relative humidity %, probe 1 | 0x0505 | float32 | 4 | Read/Notify | No |Read measured humidity from probe 1|
+| Relative humidity %, probe 1 | 0505 | float32 | 4 | Read/Notify | No |Read measured humidity from probe 1|
 | Pressure GPa, probe 1 | 0506 | float32 | 4 |Read/Notify |No | Read measured pressure from probe 1 |
 | Temperature C, probe 2 | 0507 | float32 | 4 |Read/Notify |No | Read measured temperature from probe 2 |
 | Relative humidity %, probe 2 | 0508 | float32 | 4 | Read/Notify | No |Read measured humidity from probe 2 |
