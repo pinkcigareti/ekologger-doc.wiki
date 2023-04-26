@@ -14,8 +14,8 @@
 | RPC_DIR_DELETE  | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute file path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
 | RPC_FILE_DELETE | 15 | UINT16_BYTEARRAY | f_result / absolute file path as char string | Deletes selected file, returns fs result code |
 | RPC_FS_FREE_SPACE_GET | 16 | BYTEARRAY_void | FsInfo_t / null | Returns FsInfo_t struct
-| RPC_FILE_READ_START | 17 | BYTEARRAY_BYTEARRAY | MeteoLiveData_t or f_result / absolute file path as char string | Start file read sequence, if file exists return first chunk of data, else returns fs result code |
-| RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Next Chunk of file, if no chunks left returns empty BYTEARRAY |
+| RPC_FILE_READ_START | 17 | BYTEARRAY_BYTEARRAY | FsItemReadRequest_t / absolute file path as char string | Start file read sequence, return FsItemReadRequest struct |
+| RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Next Chunk of file. Each chunk contains MeteoLiveData[2] struct. If no chunks left returns empty BYTEARRAY |
 | RPC_FIND_ME | 20 | void_void | null / null | Request Find me procedure|
 | RPC_GET_SOFTWARE_INFO | 21 | BYTEARRAY_void | SoftwareInfo_t / null | Returns Software Info struct |
 | RPC_GET_MODERN_DEVICE_ID | 22 | BYTEARRAY_void | ModernDeviceId_t / null | Returns Modern Device Id struct |
@@ -30,7 +30,7 @@
 | RPC_GET_LIVE_DATA | 2058 | BYTEARRAY_void | MeteoLiveData_t / null | Returns Live Data struct from selected probe |
 | RPC_GET_BIG_LIVE_DATA  | 2059 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Live Data struct from both probes |
 | RPC_GET_SENSOR_PRESENCE | 2060 | UINT8_void | SensorPresence_t / null | Returns Sensor presence struct for selected probe |
-| RPC_SET_ACTIVE_PROBE | 2068 | void_UINT8 |  null / uint8_t | Sets device active probe. 0 - first probe, 1 - second. Other values will return RPC_PARAM0_ERROR |
+| RPC_SET_ACTIVE_PROBE | 2068 | void_UINT8 |  null / uint8_t | Sets device active probe. 0 - first probe, 1 - second. Other values will return RPC_PARAM0_ERROR in rpc status code |
 | RPC_GET_ACTIVE_PROBE | 2069  | UINT8_void | uint8_t / null | Returns selected probe index |
 | RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings |
 | RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct
