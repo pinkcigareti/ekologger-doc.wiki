@@ -12,13 +12,13 @@
 | RPC_DIR_LIST_START       | 12 | BYTEARRAY_BYTEARRAY | FsItem_t or f_result / absolute file path as char string | Start directory listing |
 | RPC_DIR_LIST_NEXT_GET    | 13 | BYTEARRAY_void | FsItem_t or f_result / null| Returns Next Directory Item in FsItem_t struct if item exists, else returns f_result code |
 | RPC_DIR_DELETE           | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute file path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
-| RPC_FILE_DELETE          | 15 | UINT16_BYTEARRAY | uint16_t / absolute file path as char string  | Deletes selected file, returns fs result code |
+| RPC_FILE_DELETE          | 15 | UINT16_BYTEARRAY | f_result / absolute file path as char string  | Deletes selected file, returns fs result code |
 | RPC_FS_FREE_SPACE_GET    | 16 | void_BYTEARRAY | Returns FsInfo struct
 | RPC_FILE_READ_START      | 17 | BYTEARRAY_BYTEARRAY | MeteoLiveData_t or f_result / absolute file path as char string | Start file read sequence, if file exists return first chunk of data, else returns fs result code |
-| RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null |Returns Next Chunk of file, if no chunks left returns empty BYTEARRAY |
-| RPC_FIND_ME        | 20 | void_void | |
-| RPC_GET_SOFTWARE_INFO | 21 | BYTEARRAY_void | Returns Software Info struct |
-| RPC_GET_MODERN_DEVICE_ID | 22 | BYTEARRAY_void | ModernDeviceId_t / null |Returns Modern Device Id struct |
+| RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Next Chunk of file, if no chunks left returns empty BYTEARRAY |
+| RPC_FIND_ME        | 20 | void_void | null / null | |
+| RPC_GET_SOFTWARE_INFO | 21 | BYTEARRAY_void | SoftwareInfo_t / null | Returns Software Info struct |
+| RPC_GET_MODERN_DEVICE_ID | 22 | BYTEARRAY_void | ModernDeviceId_t / null | Returns Modern Device Id struct |
 
 
 ## Custom IDs
@@ -35,5 +35,5 @@
 | RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings |
 | RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct
 | RPC_SAVE_LIVE_DATA | 2092  | UINT16_void | uint16_t / null | Saves Current Live Data struct to internal storage, returns f_result code |
-
+| RPC_GET_FLAGS | 3001  | UINT32_void | ErrorFlags_t / null | Returns ErrorFlags_t struct for selected probe
 
