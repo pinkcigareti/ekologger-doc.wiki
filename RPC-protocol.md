@@ -35,5 +35,5 @@
 | RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings |
 | RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct
 | RPC_SAVE_LIVE_DATA | 2092  | UINT16_void | uint16_t / null | Saves Current Live Data struct to internal storage, returns f_result code |
-| RPC_GET_FLAGS | 3001  | UINT32_void | ErrorFlags_t / null | Returns ErrorFlags_t struct for selected probe
+| RPC_GET_FLAGS | 3001  | UINT32_void | MetoErrorFlags_t / null | Returns MetoErrorFlags_t struct for selected probe
 
