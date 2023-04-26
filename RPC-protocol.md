@@ -5,18 +5,18 @@
 | RPC_GET_DEVICE_IDS | 0 | BYTEARRAY_void | uint16_t * 34 / null | Returns Supported Device Ids |
 | RPC_GET_DEVICE_ID  | 1 | BYTEARRAY_void | OldDeviceId_t / null | Returns Old Device Id struct |
 | RPC_SET_DEVICE_DATE_TIME  | 6 | BOOL_DATETIME | bool / int64_t |Sets Device Date Time  |
-| RPC_GET_DEVICE_DATE_TIME | 7  | DATETIME_void | int64_t / null | Returns Device Current Date Time (ms passed since 01.01.2000) |
-| RPC_FACTORY_RESET        | 8  | void_void     | null / null | Resets Device Settings to default state |
-| RPC_POWER_OFF            | 9  | void_void     | null/ null  | Powers off Device |
-| RPC_GET_POWER_STATUS     | 11 | BYTEARRAY_void | PowerStatus_t / null| Returns Device Power Status struct |
-| RPC_DIR_LIST_START       | 12 | BYTEARRAY_BYTEARRAY | FsItem_t or f_result / absolute file path as char string | Start directory listing |
-| RPC_DIR_LIST_NEXT_GET    | 13 | BYTEARRAY_void | FsItem_t or f_result / null| Returns Next Directory Item in FsItem_t struct if item exists, else returns f_result code |
-| RPC_DIR_DELETE           | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute file path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
-| RPC_FILE_DELETE          | 15 | UINT16_BYTEARRAY | f_result / absolute file path as char string | Deletes selected file, returns fs result code |
-| RPC_FS_FREE_SPACE_GET    | 16 | BYTEARRAY_void | FsInfo_t / null | Returns FsInfo_t struct
-| RPC_FILE_READ_START      | 17 | BYTEARRAY_BYTEARRAY | MeteoLiveData_t or f_result / absolute file path as char string | Start file read sequence, if file exists return first chunk of data, else returns fs result code |
+| RPC_GET_DEVICE_DATE_TIME | 7 | DATETIME_void | int64_t / null | Returns Device Current Date Time (ms passed since 01.01.2000) |
+| RPC_FACTORY_RESET | 8  | void_void | null / null | Resets Device Settings to default state |
+| RPC_POWER_OFF | 9 | void_void | null/ null  | Powers off Device |
+| RPC_GET_POWER_STATUS | 11 | BYTEARRAY_void | PowerStatus_t / null| Returns Device Power Status struct |
+| RPC_DIR_LIST_START  | 12 | BYTEARRAY_BYTEARRAY | FsItem_t or f_result / absolute file path as char string | Start directory listing |
+| RPC_DIR_LIST_NEXT_GET | 13 | BYTEARRAY_void | FsItem_t or f_result / null| Returns Next Directory Item in FsItem_t struct if item exists, else returns f_result code |
+| RPC_DIR_DELETE  | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute file path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
+| RPC_FILE_DELETE | 15 | UINT16_BYTEARRAY | f_result / absolute file path as char string | Deletes selected file, returns fs result code |
+| RPC_FS_FREE_SPACE_GET | 16 | BYTEARRAY_void | FsInfo_t / null | Returns FsInfo_t struct
+| RPC_FILE_READ_START | 17 | BYTEARRAY_BYTEARRAY | MeteoLiveData_t or f_result / absolute file path as char string | Start file read sequence, if file exists return first chunk of data, else returns fs result code |
 | RPC_FILE_READ_NEXT | 18 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Next Chunk of file, if no chunks left returns empty BYTEARRAY |
-| RPC_FIND_ME        | 20 | void_void | null / null | |
+| RPC_FIND_ME | 20 | void_void | null / null | Request Find me procedure|
 | RPC_GET_SOFTWARE_INFO | 21 | BYTEARRAY_void | SoftwareInfo_t / null | Returns Software Info struct |
 | RPC_GET_MODERN_DEVICE_ID | 22 | BYTEARRAY_void | ModernDeviceId_t / null | Returns Modern Device Id struct |
 
