@@ -30,10 +30,13 @@
 | RPC_GET_LIVE_DATA | 2058 | BYTEARRAY_void | MeteoLiveData_t / null | Returns Live Data struct from selected probe |
 | RPC_GET_BIG_LIVE_DATA  | 2059 | BYTEARRAY_void | MeteoLiveData_t[2] / null | Returns Live Data struct from both probes |
 | RPC_GET_SENSOR_PRESENCE | 2060 | UINT8_void | SensorPresence_t / null | Returns Sensor presence struct for selected probe |
+| RPC_SET_ALLOW_CHARGING | 2067 | void_BOOL | null / uint8_t | 1 - enables device charging. 0 - disables device charging |
 | RPC_SET_ACTIVE_PROBE | 2068 | void_UINT8 |  null / uint8_t | Sets device active probe. 0 - first probe, 1 - second. Other values will return RPC_PARAM0_ERROR in rpc status code |
-| RPC_GET_ACTIVE_PROBE | 2069  | UINT8_void | uint8_t / null | Returns selected probe index |
-| RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings |
-| RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct
-| RPC_SAVE_LIVE_DATA | 2092  | UINT16_void | uint16_t / null | Saves Current Live Data struct to internal storage, returns f_result code |
-| RPC_GET_FLAGS | 3001  | UINT32_void | MetoErrorFlags_t / null | Returns MetoErrorFlags_t struct for selected probe
+| RPC_GET_ACTIVE_PROBE | 2069  | UINT8_void | uint8_t / null | Returns selected probe index 
+| RPC_SET_DEVICE_SETTINGS | 2090 | void_UINT32 | null / DeviceSettings_t | Sets new device settings 
+| RPC_GET_DEVICE_SETTINGS | 2091 | UINT32_void | DeviceSettings_t / null | Returns device settings struct 
+| RPC_SAVE_LIVE_DATA | 2092  | UINT16_void | uint16_t / null | Saves Current Live Data struct to internal storage, returns f_result code 
+| RPC_GET_DISPLAY_CONTRAST | 2093  | UINT8_void | uint8_t / null | Returns current display contrast (from 0 to 255) 
+| RPC_SET_DISPLAY_CONTRAST | 2094  | void_UINT8 | null / uint8_t | Sets new display contrast (from 0 to 255) 
+| RPC_GET_FLAGS | 3001  | UINT32_void | MeteoErrorFlags_t / null | Returns MeteoErrorFlags_t struct for selected probe 
 
