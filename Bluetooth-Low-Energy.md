@@ -21,7 +21,7 @@ Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where x
 
 | Characteristic name  | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
 | ---- | ---- |----| ---- | ---- | ---- | ---- |
-| Live Data Ready | 0201 | uint8 | 1 | Read | Returns 1 if Live Data is ready, otherwise returns 0
+| Live Data Ready | 0201 | uint8 | 1 | Read | No |Returns 1 if Live Data is ready, otherwise returns 0
 | Live Data | 0202| MeteoLiveData_t | 162 | Read | No | Returns MeteoLiveData_t[2] struct |
 | Live Data save | 0203| any | variable | Write | No | On write saves current MeteoLiveData_t[2] struct to internal storage | 
 
