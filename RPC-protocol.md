@@ -11,7 +11,7 @@
 | RPC_GET_POWER_STATUS | 11 | BYTEARRAY_void | PowerStatus_t / null| Returns Device Power Status struct |
 | RPC_DIR_LIST_START  | 12 | BYTEARRAY_BYTEARRAY | FsItem_t or f_result / absolute file path as char string | Start directory listing |
 | RPC_DIR_LIST_NEXT_GET | 13 | BYTEARRAY_void | FsItem_t or f_result / null| Returns Next Directory Item in FsItem_t struct if item exists, else returns f_result code |
-| RPC_DIR_DELETE  | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute file path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
+| RPC_DIR_DELETE  | 14 | UINT16_BYTEARRAY_BOOL | f_result / absolute directory path as char string && force_delete as bool  | Deletes selected directory, returns fs result code |
 | RPC_FILE_DELETE | 15 | UINT16_BYTEARRAY | f_result / absolute file path as char string | Deletes selected file, returns fs result code |
 | RPC_FS_FREE_SPACE_GET | 16 | BYTEARRAY_void | FsInfo_t / null | Returns FsInfo_t struct
 | RPC_FILE_READ_START | 17 | BYTEARRAY_BYTEARRAY | FsItemReadRequest_t / absolute file path as char string | Start file read sequence, return FsItemReadRequest struct |
