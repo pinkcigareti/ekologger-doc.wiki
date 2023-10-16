@@ -32,7 +32,7 @@ Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where x
 | Persistent node count | 0301| uint32 | 4 | Read/Notify| No | On read returns node count from all files, on notify sends updated node count after each write to internal storage |
 | Current node read | 0303| int64_t / MeteoLiveData_t[2] | 8 / 162 | Write/Notify | No | Receives ts of file in ms passed since 2000.01.01, returns all contents of file, each packet will contain one MeteoLiveData[2] struct
 | Current node delete | 0304 | int64_t / null | 8 / 0 | Write | No | Deletes selected file from timestamp (ms passed since 2000.01.01)
-| Nodes Date          | 0306  | any / nodes_date_info_t | variable / sizeof(nodes_date_info) | Write/Notify | No | On Write returns nodes_date_info_t for each file on internal storage, in the end will send empy node_date_info_t (each field is 0)
+| Nodes Date          | 0306  | any / nodes_date_info_t | variable / sizeof(nodes_date_info) | Write/Notify | No | On Write, send notification packets, each packet containig nodes_date_info_t for presented file, in the end will send empy node_date_info_t (each field is 0) 
 
 # Ready-to-use live data service (UUID 0500)
 ## All chars on notify will send data in 1 second interval
