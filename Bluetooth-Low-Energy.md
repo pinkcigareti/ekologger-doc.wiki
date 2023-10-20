@@ -48,6 +48,7 @@ Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where x
 | Velocity m/s, probe 2 | 0511 | float32 | 4 | Read/Notify |No |Read measured velocity from probe 2 |
 | Wbgt index C | 0512 | float32 | 4 |Read/Notify |No |Read measured wbgt index |
 
-
+# Experimental (will be added in v3.1 firmware update)
+# Device Filesystem access service (UUID 0600)
 
 
