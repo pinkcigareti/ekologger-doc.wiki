@@ -59,7 +59,7 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Dir list | 0601 | input(char string) / output(FsItem_t or uint16_t) | input(variable) / output(sizeof(FsItem) or uint16_t)  |  Write / Notify | No |  List all directory items in selected path  |
 | Dir delete | 0602 | input( null terminated char string + uint8_t after string end) / output(uint16_t) | input(variable) / output(2) | Write/Notify | No | Delete selected directory |
 | File delete  | 0603 | input(null terminated char string) / output(uint16_t) | input(variable) / output(2) | Write/Notify |No | Delete selected file|
-| File system space info  | 0604 | FsMemSpaceInfo | sizeof(FsMemSpaceInfo) | Read | No | Read File system memory information |
+| File system space info  | 0604 | FsInfo | sizeof(FsInfo_t) | Read | No | Read File system memory information |
 | File read  | 0605 | input(null terminated char string) / output(FsItemReadRequest or MeteoLiveData_t[2]) | input(variable) / output(sizeof(FsItemReadRequest) or MeteoLiveData_t[2]) | Write / Notify | No | Read selected file |
 
 
