@@ -1,7 +1,7 @@
 Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where xxxx is service or characteristic uuid
 
 # Note 
-For correct work client should support Bluetooth Low Energy Data Length Extension (DLE) which is presented since Bluetooth 4.2.  
+For correct work client must support Bluetooth Low Energy Data Length Extension (DLE) which is presented since Bluetooth 4.2.  
 
 # **Services**
 
