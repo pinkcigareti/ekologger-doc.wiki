@@ -35,7 +35,7 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 
 | Characteristic name  | UUID | Type In/Out | Size in bytes In/Out | IO specifiers | Authentication needed | Description |
 | ---- | ---- |----| ---- | ---- | ---- | ---- |
-| Persistent node count | 0301| uint32 | 4 | Read/Notify| No | On read returns node count from all files, on notify sends updated node count after each write to internal storage, when 0 is written server will format internal filesystem |
+| Persistent node count | 0301| uint32 | 4 | Write/Read/Notify| No | On read returns node count from all files, on notify sends updated node count after each write to internal storage, when 0 is written server will format internal filesystem |
 
 
 # Ready-to-use live data service (UUID 0500)
