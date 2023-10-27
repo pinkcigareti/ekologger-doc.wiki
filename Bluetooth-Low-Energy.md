@@ -10,7 +10,7 @@ For correct work client should support Bluetooth Low Energy Data Length Extensio
 |---|---|
 | Device Information Service | 180A |
 | Service Changed Characteristic | 2A05 |
-| Battery Level State | 0x2A1B |
+| Battery Level State | 2A1B |
 ## Custom Services
 # Device ID and state service (UUID 0100)
 | Characteristic name  | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
