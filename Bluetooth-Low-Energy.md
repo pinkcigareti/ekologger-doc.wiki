@@ -60,6 +60,7 @@ Base UUID for ekologger devices is 0000xxxx-10ae-4c36-9a27-96bcd4c7f835, where x
 
 
 # Device Filesystem access characteristics description
+For fs system code descriptions see this https://github.com/pinkcigareti/ekologger-doc/wiki/Filesystem-operation-codes
 ## Dir list 
 Steps to receive directory items:
 1. Subscribe to notification
