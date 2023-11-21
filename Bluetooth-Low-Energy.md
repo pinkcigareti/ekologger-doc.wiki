@@ -88,3 +88,15 @@ Steps to read server file:
 3. Server sends FsItemReadRequest struct as notification. This struct contains uint16_t fs operation result code and count of records(MeteoLiveData_t[2]) in file represented as uint32_t. 
 4. If fs operation succeed, servers sends all contents of file, each notification packet will contain MeteoLiveData_t[2] struct
 
+
+# Device settings service (UUID C6A8)
+# This service has its own custom UUID (C6A8C6A8-17C7-411D-94DF-5C486558F0F5) apart from Base ECO-E UUID
+| Characteristic name | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
+| ----| ----| ---| ----| ---- | ---- |----|
+| Logger state | 6024 | bool | 1 |Write / Read / Notify | No |  Enable - disable device data logger  |
+| Logger interval | 6025 | uint32_t | 4 |Write / Read / Notify | No | Get / Set device data logger interval in seconds (valid values range from 1 to 86400) |
+| Display auto off state  | 6026 | bool | 1 |Write / Read / Notify | No | Enable - disable display auto off timeout behaviour|
+| Display auto off interval  | 6027 | uint16_t | 2 | Write / Read / Notify | No | Get / Set display off timeout in seconds (valid values range from 15 to 1800) |
+| Display contrast | 6028 | uint8_t | 1 | Write / Read / Notify | No | Get / Set display contrast value (0-255) |
+
+
