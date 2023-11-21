@@ -21,7 +21,6 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Date Time | 01000500 | int64_t | 8 | Read/Notify/Write | No | On read will return current device date time in ms passed since 01.01.2000. On write sets device date time to written value. On notify sends device date time in 1 second interval |
 | Device Workmode (Channel 1) | 01000600| uint32_t| 4 | Read/Write/Notify | No | Get / Set device workmode for channel 1  |
 | Device Workmode (Channel 2) | 01000601| uint32_t| 4 | Read/Write/Notify | No | Get / Set device workmode for channel 2  |
-| Find Me         | 0107 | any | variable | Write | No | Request Device Find me procedure |
 
 
 # Device data access and control service (UUID 0200XXXX0)
@@ -99,5 +98,5 @@ Steps to read server file:
 | Display auto off state  | 6026 | bool | 1 |Write / Read / Notify | No | Enable - disable display auto off timeout behaviour|
 | Display auto off interval  | 6027 | uint16_t | 2 | Write / Read / Notify | No | Get / Set display off timeout in seconds (valid values range from 15 to 1800) |
 | Display contrast | 6028 | uint8_t | 1 | Write / Read / Notify | No | Get / Set display contrast value (0-255) |
-
+| Find Me  | 6029 | any | variable | Write | No | Request Device Find me procedure |
 
