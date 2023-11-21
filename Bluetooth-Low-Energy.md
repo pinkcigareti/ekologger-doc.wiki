@@ -51,7 +51,7 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Pressure GPa, channel 2 | 05000701| float32 | 4 |Read/Notify |No | Read measured pressure from channel 2 |
 | Velocity m/s, probe 1  | 05000800| float32 | 4 | Read/Notify |No  |Read measured wind velocity from channel 1 |
 | Velocity m/s, probe 2 | 05000801| float32 | 4 | Read/Notify |No |Read measured wind velocity from channel 2 |
-| Wbgt index C | 0512 | float32 | 4 |Read/Notify |No |Read measured wbgt index |
+| Wbgt index C | 05000900| float32 | 4 |Read/Notify |No |Read measured wbgt index |
 
 # Experimental (will be added in v3.1 firmware update)
 # Device Filesystem access service (UUID 0600)
