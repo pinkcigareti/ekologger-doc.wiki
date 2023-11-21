@@ -89,7 +89,7 @@ Steps to read server file:
 4. If fs operation succeed, servers sends all contents of file, each notification packet will contain MeteoLiveData_t[2] struct
 
 
-# Device settings service (UUID C6A8)
+# Device settings service (UUID C6A8XXX)
 # This service has its own custom UUID (C6A8C6A8-17C7-411D-94DF-5C486558F0F5) apart from Base ECO-E UUID
 | Characteristic name | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
 | ----| ----| ---| ----| ---- | ---- |----|
