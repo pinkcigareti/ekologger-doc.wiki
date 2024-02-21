@@ -106,7 +106,7 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Logger interval | c6a86024 | uint32_t | 4  | Read/Write | No | Get / Set logger intrerval in seconds. 0 - means logger is disabled |
 | Display auto off internval | c6a86025| uint16_t | 2  | Read/Write | No | Get / Set display auto off intrerval in seconds. 0 - means display is always on |
 | Display contrast | c6a86026 | uint8_t | 1 | Read/Write | No | Get / Set display contrast|
-| Screens autoswitch configuration | c6a86027 | uint16_t | 2 | Read/Write | No | Set screens autoswitch configuration. 0 - screen autoswitch is disabled completly |
+| Screens autoswitch configuration | c6a86027 | uint16_t | 2 | Read/Write | No | Get / Set screens autoswitch configuration. 0 - screen autoswitch is disabled completly |
 | Ta average tmo, channel 1 | c6a86028 | uint32_t | 4 |Read/Write |No | Get / Set ta averaging tmo in seconds for channel 1 |
 | Ta average tmo, channel 2 | c6a86029 | uint32_t | 4 |Read/Write |No | Get / Set ta averaging tmo in seconds for channel 2|
 
