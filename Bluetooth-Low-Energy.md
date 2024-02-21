@@ -24,6 +24,8 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Device Workmode, channel 1 | 01000600| uint32_t| 4 | Read / Write / Notify | No | Get / Set device workmode for channel 1  |
 | Device Workmode  channel 2) | 01000601| uint32_t| 4 | Read/Write/Notify | No | Get / Set device workmode for channel 2  |
 | Find me | 01000700 | None | 0 | Write | No | Request Find me procedure 
+| Sensors presence, channel 1 | 01000800 | uint8_t | 1 | Read | No | Get sensors presence on channel 1
+| Sensors presence, channel 2 | 01000801 | uint8_t | 1| Read | No | Get sensors presence on channel 2
 
 # Device data access and control service (UUID 0200)
 
