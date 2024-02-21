@@ -1,7 +1,21 @@
-* {year} - last two digits of year
-* {day} - two digits of month day
-* {month} - two digits of month
 
-* ../ -> root directory
-* ../{year} -> this directories contain all files created in the following year. 
-* .../{year}/{day}{month}.bin -> this files contain LiveData records. Each record is represented as MeteoLiveData_t[2] array stuct, where first struct is data from first probe and second struct is data from second probe
+{probe_directory} - This directory is created when current livedata or data statistics is written to internal storage. Depends on number of connected probes and their type. For example if device had THPV and THP probes connected directory name will be "1ChTHPV+2ChTHP".
+
+{data_type} - Can be either "stats" or "data". "data" - contains files with measured livedata. "stats" - contains files with data statistics for specific period. 
+
+{data_filename} - "{year}.{month}.{day}.bin"
+
+
+{stats_filename} - "{yearStart}.{monthStart}.{dayStart}.{hourStart}.{minStart}.{secStart}-{yearEnd}.{monthEnd}.{dayEnd}.{hourEnd}.{minEnd}.{secEnd}"
+
+
+listing.dat - text file, contains all file or directory names in current file
+
+
+
+* ./ -> root directory
+* ../{probe_directory}
+* .../data
+* ..../{data_filename} 
+* .../stats
+* ..../{stats_filename} 
