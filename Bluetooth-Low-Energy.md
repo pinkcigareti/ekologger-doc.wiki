@@ -124,7 +124,7 @@ Steps to receive directory items:
 
 ## Fs item delete
 Steps to delete server file:
-1. Write null terminated char string that represents absolute path to file or directory. Then read uint16_t that represents operation result code. Note, if directory is not empty, all files and directories inside it will be deleted
+1. Write null terminated char string that represents absolute path to file or directory. Then read uint16_t that represents operation result code. **Note!!! If directory is not empty, all files and directories inside will be deleted**
 
 ## File read
 Steps to read server file:
