@@ -133,7 +133,7 @@ Steps to delete server file:
 ## File read
 Steps to read server file:
 1. Write null terminated char string that represents absolute path to file. 
-2. Read FsFileReadRequest struct from characteristic. This struct contains uint16_t fs operation result code and count of file chunks that will be sent in the next step. 
-3. Next read response will contain chunk of file as bytes array. Perform read operation until server responds with empty read response, meaning that all file chunks are sent. 
+2. Read FsFileReadRequest struct from characteristic. This struct contains uint16_t fs operation result code and total count of file chunks that will be sent in the next step. 
+3. Next read response will contain chunk of file as byte array. Perform read operation until server responds with empty read response, meaning that all file chunks are sent. 
 4. To reset file read operation go to 1 step
 
