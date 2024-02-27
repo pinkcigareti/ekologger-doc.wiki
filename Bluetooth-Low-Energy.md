@@ -88,21 +88,21 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Pressure GPa, channel 2 | 07000701| float32 | 4 |Read/Notify |No | Read maximum measured pressure from channel 2 |
 | Velocity m/s, channel 1  | 07000800| float32 | 4 | Read/Notify |No  |Read maximum measured wind velocity from channel 1 |
 | Velocity m/s, channel 2 | 07000801| float32 | 4 | Read/Notify |No |Read maximum measured wind velocity from channel 2 |
-| Wbgt index C | 07000900| float32 | 4 |Read/Notify |No |Read measured wbgt index |
+| Wbgt index C | 07000900| float32 | 4 |Read/Notify |No |Read maximum measured wbgt index |
 
 
 # Ready-to-use live data stats service - average (UUID 08000000)
 | Characteristic name | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
 | ----| ----| ---| ----| ---- | ---- |----|
-| Temperature C, channel 1 | 08000400| float32 | 4  | Read/Notify | No | Read maximum measured temperature from channel 1 |
-| Temperature C, channel 2 | 08000401| float32 | 4  | Read/Notify | No | Read maximum measured temperature from channel 2 |
-| Relative humidity %, channel 1 | 08000500| float32 | 4 | Read/Notify | No |Read maximum measured humidity from channel 1|
-| Relative humidity %, channel 2 | 08000501| float32 | 4 | Read/Notify | No |Read maximum measured humidity from channel 2|
-| Pressure GPa, channel 1 | 08000700| float32 | 4 |Read/Notify |No | Read maximum  measured pressure from channel 1 |
-| Pressure GPa, channel 2 | 08000701| float32 | 4 |Read/Notify |No | Read maximum measured pressure from channel 2 |
-| Velocity m/s, channel 1  | 08000800| float32 | 4 | Read/Notify |No  |Read maximum measured wind velocity from channel 1 |
-| Velocity m/s, channel 2 | 08000801| float32 | 4 | Read/Notify |No |Read maximum measured wind velocity from channel 2 |
-| Wbgt index C | 08000900 | float32 | 4 |Read/Notify |No |Read measured wbgt index |
+| Temperature C, channel 1 | 08000400| float32 | 4  | Read/Notify | No | Read average measured temperature from channel 1 |
+| Temperature C, channel 2 | 08000401| float32 | 4  | Read/Notify | No | Read average measured temperature from channel 2 |
+| Relative humidity %, channel 1 | 08000500| float32 | 4 | Read/Notify | No |Read average measured humidity from channel 1|
+| Relative humidity %, channel 2 | 08000501| float32 | 4 | Read/Notify | No |Read average measured humidity from channel 2|
+| Pressure GPa, channel 1 | 08000700| float32 | 4 |Read/Notify |No | Read average measured pressure from channel 1 |
+| Pressure GPa, channel 2 | 08000701| float32 | 4 |Read/Notify |No | Read average measured pressure from channel 2 |
+| Velocity m/s, channel 1  | 08000800| float32 | 4 | Read/Notify |No  |Read average measured wind velocity from channel 1 |
+| Velocity m/s, channel 2 | 08000801| float32 | 4 | Read/Notify |No |Read average measured wind velocity from channel 2 |
+| Wbgt index C | 08000900 | float32 | 4 |Read/Notify |No |Read average measured wbgt index |
 
 # Device state and settings (UUID - c6a8c6a8-17c7-411d-94df-5c486558f0f5)
 | Characteristic name | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
