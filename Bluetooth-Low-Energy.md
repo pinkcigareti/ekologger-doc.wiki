@@ -35,6 +35,8 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Live Data Channel 2 | 02000201| MeteoLiveData_t | 81 | Read | No | Returns MeteoLiveData_t struct from channel 2 |
 | Live Data save | 02000300 | None | 0 | Write | No | On write saves current data to internal device storage | 
 | Live Data stats period | 02000400 | int64_t | 8 | Read / Write | No |  On read returns time passed since stats session started. On write resets stats session and saves it to internal storage
+| Live Data trends Channel 1 | 02000800 | uint32_t | 4 | Read / Notify | No | Read livedata trend bitfield for channel 1 |
+| Live Data trends Channel 2 | 02000801 | uint32_t | 4 | Read / Notify | No | Read livedata trend bitfield for channel 2 |
 
 # Device persistent data access service (UUID 03000000)
 
