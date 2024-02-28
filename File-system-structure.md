@@ -9,7 +9,7 @@
 {stats_filename} - "{yearStart}.{monthStart}.{dayStart}.{hourStart}.{minStart}.{secStart}-{yearEnd}.{monthEnd}.{dayEnd}.{hourEnd}.{minEnd}.{secEnd}"
 
 
-listing.dat - text file, contains all file or directory names in current file
+listing.dat - text file, contains all file or directory names in current directory
 
 
 
