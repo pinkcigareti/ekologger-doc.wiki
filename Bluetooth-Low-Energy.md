@@ -16,7 +16,8 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Characteristic name  | UUID | Type | Size in bytes | IO specifiers | Authentication needed | Description |
 | ---- | ---- |----| ---- | ---- | ---- | ---- |
 | Firmware ID  | 01000100 | EseBasicFirmwareID| sizeof(EseBasicFirmwareID) | Read | No | Returns EseBasicFirmwareID struct |
-| Software ID | 01000200 | EseSoftwareInfo| sizeof(EseSoftwareInfo) | Read | No | Returns EseSoftwareInfostruct 
+| Software ID channel 1 | 01000200 | EseSoftwareInfo| sizeof(EseSoftwareInfo) | Read | No | Returns EseSoftwareInfo struct for channel 1 |
+| Software ID channel 2 | 01000201 | EseSoftwareInfo| sizeof(EseSoftwareInfo) | Read | No | Returns EseSoftwareInfo struct for channel 1 |
 | Health channel 1 | 01000300 | uint32_t | 4 | Read | No | Returns device health state from channel 1 |
 | Health, channel 2 | 01000301 | uint32_t | 4 | Read | No | Returns device health state from channel 2 |
 | Power Status   | 01000400| EsePowerStatus| sizeof(EsePowerStatus) | Read / Notify | No | On read Returns EsePowerStatus struct / on notify sends PowerStatus struct after each internal device power status change
@@ -112,7 +113,7 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 | Display contrast | c6a86026 | uint8_t | 1 | Read/Write | No | Get / Set display contrast|
 | Screens autoswitch configuration | c6a86027 | uint16_t | 2 | Read/Write | No | Get / Set screens autoswitch configuration. 0 - screen autoswitch is disabled completly |
 | Ta average tmo, channel 1 | c6a86028 | uint32_t | 4 |Read/Write |No | Get / Set ta averaging tmo in seconds for channel 1 |
-| Ta average tmo, channel 2 | c6a86029 | uint32_t | 4 |Read/Write |No | Get / Set ta averaging tmo in seconds for channel 2|
+| Ta average tmo, channel 2 | c6a86029 | uint32_t | 4 |Read/Write |No | Get / Set ta averaging tmo in seconds for channel 2 |
 
 
 
@@ -120,6 +121,9 @@ For correct work client must support Bluetooth Low Energy Data Length Extension 
 
 # Device Filesystem access characteristics description
 For fs system code descriptions see this https://github.com/pinkcigareti/ekologger-doc/wiki/Filesystem-operation-codes
+
+## !!! If device hangs after read or write to Device persistent data access service characteristic try to format filesystem by writing 0 to Persistent node count characteristic. 
+
 ## Dir list 
 Steps to receive directory items:
 1. Write null terminated char string that represents absolute path. For example, to list all items in root directory items write "/". 
